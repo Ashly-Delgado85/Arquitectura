@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="26" height="19" tilewidth="16" tileheight="16" infinite="0" nextlayerid="4" nextobjectid="1">
+ <tileset firstgid="1" source="TileImages/Mapa/Agua_5.tsx"/>
+ <tileset firstgid="2" name="Tierra_1" tilewidth="16" tileheight="16" tilecount="1" columns="1">
+  <image source="TileImages/Mapa/Tierra_1.png" width="16" height="16"/>
+ </tileset>
+ <tileset firstgid="3" source="TileImages/Mapa/Arena_2.tsx"/>
+ <tileset firstgid="4" source="TileImages/Mapa/Arena_3.tsx"/>
+ <tileset firstgid="5" source="TileImages/Mapa/Tierra_2.tsx"/>
+ <tileset firstgid="6" source="TileImages/Mapa/Pasto_5.tsx"/>
+ <tileset firstgid="7" name="Pasto_2" tilewidth="16" tileheight="16" tilecount="1" columns="1">
+  <image source="TileImages/Mapa/Pasto_2.png" width="16" height="16"/>
+ </tileset>
+ <tileset firstgid="8" source="TileImages/Mapa/Agua_4.tsx"/>
+ <tileset firstgid="9" name="Agua_3" tilewidth="16" tileheight="16" tilecount="1" columns="1">
+  <image source="TileImages/Mapa/Agua_3.png" width="16" height="16"/>
+ </tileset>
+ <tileset firstgid="10" source="TileImages/Mapa/Pasto_3.tsx"/>
+ <tileset firstgid="11" source="TileImages/Mapa/Agua_2.tsx"/>
+ <tileset firstgid="12" source="TileImages/Mapa/Agua_1.tsx"/>
+ <tileset firstgid="13" source="TileImages/Mapa/Agua_6.tsx"/>
+ <tileset firstgid="14" name="Tierra_3" tilewidth="16" tileheight="16" tilecount="1" columns="1">
+  <image source="TileImages/Mapa/Tierra_3.png" width="16" height="16"/>
+ </tileset>
+ <tileset firstgid="15" name="Arena_1" tilewidth="16" tileheight="16" tilecount="1" columns="1">
+  <image source="TileImages/Mapa/Arena_1.png" width="16" height="16"/>
+ </tileset>
+ <tileset firstgid="16" source="TileImages/Mapa/Pasto_1.tsx"/>
+ <tileset firstgid="17" source="TileImages/Naturaleza/Rama.tsx"/>
+ <tileset firstgid="18" source="TileImages/Naturaleza/Arbusto.tsx"/>
+ <tileset firstgid="19" source="TileImages/Naturaleza/Piedra.tsx"/>
+ <tileset firstgid="20" source="TileImages/Naturaleza/Tronco.tsx"/>
+ <tileset firstgid="21" source="TileImages/Mapa/Agua_8.tsx"/>
+ <tileset firstgid="22" source="TileImages/Mapa/Agua_11.tsx"/>
+ <tileset firstgid="23" source="TileImages/Mapa/Agua_12.tsx"/>
+ <tileset firstgid="24" source="TileImages/Mapa/Agua_7.tsx"/>
+ <tileset firstgid="25" source="TileImages/Mapa/Agua_9.tsx"/>
+ <tileset firstgid="26" source="TileImages/Mapa/Agua_10.tsx"/>
+ <tileset firstgid="27" source="TileImages/Mapa/Agua_13.tsx"/>
+ <tileset firstgid="28" source="TileImages/Mapa/Agua_14.tsx"/>
+ <tileset firstgid="29" source="TileImages/Naturaleza/Flor.tsx"/>
+ <tileset firstgid="30" source="TileImages/Naturaleza/Diamante_Verde.tsx"/>
+ <tileset firstgid="31" source="TileImages/Personaje.tsx"/>
+ <tileset firstgid="32" source="TileImages/Naturaleza/Diamante_Morado.tsx"/>
+ <tileset firstgid="33" source="TileImages/Calvo.tsx"/>
+ <layer id="1" name="Map" width="26" height="19">
+  <data encoding="csv">
+21,21,21,21,21,21,21,22,21,21,21,21,21,21,21,21,21,21,21,21,21,22,21,21,21,21,
+21,21,25,23,23,23,23,23,26,25,23,23,23,23,23,23,23,23,23,23,23,23,23,26,21,21,
+21,21,11,15,15,4,3,15,12,11,15,16,7,6,7,16,16,16,16,16,10,16,7,12,21,21,
+21,21,11,15,3,15,15,15,12,11,15,15,3,15,16,16,16,16,16,10,16,6,16,12,21,21,
+21,21,11,15,15,15,4,15,12,11,15,15,15,15,16,6,10,10,16,16,16,16,16,12,21,21,
+21,21,11,15,15,15,15,15,12,11,15,15,3,15,15,16,10,16,6,16,16,7,16,12,21,21,
+22,21,11,3,15,15,15,15,1,13,15,4,15,15,15,6,16,16,16,16,7,7,16,12,21,21,
+21,21,11,4,15,15,15,3,15,15,15,15,15,15,15,16,16,16,16,16,6,6,16,12,21,21,
+21,21,11,15,15,15,3,15,9,8,15,15,15,15,16,16,16,6,7,16,16,16,16,12,22,21,
+21,21,11,2,5,15,15,15,12,11,15,15,15,6,7,16,16,16,16,16,16,10,16,12,21,22,
+21,22,11,2,2,2,2,2,12,11,15,15,15,6,16,16,6,16,16,10,16,16,6,12,21,21,
+21,21,11,14,2,2,2,14,12,11,15,2,2,2,16,16,16,6,16,16,16,16,16,12,21,21,
+21,21,11,2,2,2,2,2,12,11,2,14,2,2,2,16,7,16,16,16,6,16,16,12,21,21,
+21,21,11,2,14,2,2,2,12,11,2,2,5,2,2,2,16,16,16,10,6,16,7,12,21,21,
+21,21,11,2,2,2,5,14,12,11,2,2,2,2,14,2,2,16,16,16,16,6,6,12,21,21,
+21,21,11,2,2,2,2,2,12,11,2,2,2,14,2,2,2,2,6,7,16,16,10,12,21,21,
+21,21,11,14,5,2,2,2,12,11,14,2,2,5,2,2,2,2,16,6,7,16,10,12,21,21,
+21,22,27,24,24,24,24,24,28,27,24,24,24,24,24,24,24,24,24,24,24,24,24,28,21,22,
+21,21,21,21,21,21,21,21,21,21,21,22,21,21,21,21,21,21,21,21,21,21,21,21,21,21
+</data>
+ </layer>
+ <layer id="2" name="Nature" width="26" height="19">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,0,18,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,0,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,20,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,
+0,0,0,0,0,17,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,18,0,0,0,0,0,0,
+0,0,0,19,0,0,19,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,18,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,18,0,0,0,0,0,0,
+0,0,0,0,19,0,17,0,0,0,17,0,19,0,0,19,0,0,0,0,0,18,0,0,0,0,
+0,0,0,0,0,19,0,0,0,0,0,0,17,0,0,0,0,0,0,0,18,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="3" name="Objects" width="26" height="19">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,30,0,0,0,0,0,30,0,29,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,
+0,0,0,0,0,0,0,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,30,0,0,0,0,0,0,0,0,0,0,30,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,32,0,0,0,32,0,0,0,0,29,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,32,0,32,0,0,0,0,32,0,0,0,0,0,32,0,0,0,29,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>
